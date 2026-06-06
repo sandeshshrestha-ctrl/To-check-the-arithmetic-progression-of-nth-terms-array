@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/sandeshshrestha/Desktop/c++_CE/hello_world'
+relocations:     []
+...
